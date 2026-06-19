@@ -1,18 +1,66 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
   <defs>
-    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0ea5e9"/>
+    <radialGradient id="bg" cx="50%" cy="32%" r="80%">
+      <stop offset="0%" stop-color="#75aadb" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#75aadb" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#05080f"/>
     </radialGradient>
-    <linearGradient id="jersey" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.25"/>
+    <radialGradient id="spot" cx="50%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.35"/>
     </linearGradient>
+    <clipPath id="torso">
+      <path d="M58 320 C58 232 104 196 160 196 C216 196 262 232 262 320 Z"/>
+    </clipPath>
   </defs>
+
+  <!-- backdrop -->
   <rect width="320" height="320" fill="url(#bg)"/>
-  <circle cx="160" cy="120" r="58" fill="#f4d6b8"/>
-  <path d="M70 320 C70 230 110 196 160 196 C210 196 250 230 250 320 Z" fill="url(#jersey)"/>
-  <path d="M70 320 C70 230 110 196 160 196 C210 196 250 230 250 320 Z" fill="#38bdf8" fill-opacity="0.55"/>
-  <text x="160" y="290" font-family="Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff" fill-opacity="0.9" text-anchor="middle">10</text>
-  <text x="160" y="135" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#1f2937" text-anchor="middle">LM</text>
+  <rect width="320" height="320" fill="url(#spot)"/>
+
+  <!-- neck -->
+  <rect x="142" y="158" width="36" height="50" rx="14" fill="#d8a878"/>
+  <rect x="142" y="158" width="36" height="50" rx="14" fill="#000000" fill-opacity="0.12"/>
+
+  <!-- torso / jersey -->
+  <path d="M58 320 C58 232 104 196 160 196 C216 196 262 232 262 320 Z" fill="#75aadb"/>
+  
+    <g clip-path="url(#torso)">
+      <rect x="60" y="196" width="20" height="160" fill="#ffffff" fill-opacity="0.85"/><rect x="100" y="196" width="20" height="160" fill="#ffffff" fill-opacity="0.85"/><rect x="140" y="196" width="20" height="160" fill="#ffffff" fill-opacity="0.85"/><rect x="180" y="196" width="20" height="160" fill="#ffffff" fill-opacity="0.85"/><rect x="220" y="196" width="20" height="160" fill="#ffffff" fill-opacity="0.85"/><rect x="260" y="196" width="20" height="160" fill="#ffffff" fill-opacity="0.85"/>
+    </g>
+  <path d="M58 320 C58 232 104 196 160 196 C216 196 262 232 262 320 Z" fill="url(#shade)"/>
+  <!-- collar -->
+  <path d="M138 198 L160 224 L182 198 L172 196 L160 208 L148 196 Z" fill="#ffffff"/>
+
+  <!-- shirt number -->
+  <text x="160" y="300" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff" fill-opacity="0.92" text-anchor="middle">10</text>
+
+  <!-- head -->
+  <ellipse cx="160" cy="116" rx="52" ry="56" fill="#d8a878"/>
+  <!-- ear -->
+  <circle cx="110" cy="120" r="9" fill="#d8a878"/>
+  <circle cx="210" cy="120" r="9" fill="#d8a878"/>
+  <!-- soft face shading -->
+  <ellipse cx="160" cy="116" rx="52" ry="56" fill="url(#shade)" fill-opacity="0.4"/>
+  <!-- hair -->
+  <path d="M108 110 C108 64 150 56 160 56 C170 56 212 64 212 110 C212 92 196 80 160 80 C124 80 108 92 108 110 Z" fill="#3b2a1a"/>
+  <path d="M108 112 C100 96 108 70 132 62 C120 78 118 96 120 112 Z" fill="#3b2a1a"/>
+  <!-- eyes -->
+  <circle cx="140" cy="116" r="5" fill="#15110c"/>
+  <circle cx="180" cy="116" r="5" fill="#15110c"/>
+  <!-- brows -->
+  <rect x="131" y="103" width="18" height="4" rx="2" fill="#3b2a1a"/>
+  <rect x="171" y="103" width="18" height="4" rx="2" fill="#3b2a1a"/>
+  <!-- smile -->
+  <path d="M146 140 Q160 152 174 140" stroke="#5b3a25" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- initials chip -->
+  <g>
+    <rect x="120" y="232" width="80" height="26" rx="13" fill="#000000" fill-opacity="0.28"/>
+    <text x="160" y="250" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#ffffff" text-anchor="middle">LM</text>
+  </g>
 </svg>
